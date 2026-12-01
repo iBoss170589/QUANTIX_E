@@ -1,9 +1,9 @@
 {
-    "version":  "1.0.82.0",
-    "downloadUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.82.0/QUANTIX_E_1.0.82.0.zip",
-    "sha256":  "8C448D6EF32EEE0F9E36D4744209E2D5924606C2AC787970277CC8E24612E852",
-    "updaterUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.82.0/UpdaterQUANTIX.exe",
-    "updaterSha256":  "6D60496EFB8781E67D91214E580340BD98A8EEBDA89FB1C5B49899562BC64026",
-    "notes":  "Reporte de cierre: utiliza los mismos cobros y comisiones de la caja confirmada; evita sumar otra vez la cobranza historica por folios relacionados y ajustes de cartera. Conserva arqueo, historial y validacion de totales. No requiere rutinas SQL nuevas.",
+    "version":  "1.0.83.0",
+    "downloadUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.83.0/QUANTIX_E_1.0.83.0.zip",
+    "sha256":  "C4C3EE29319983CFF7F7BE7EDA7074D15425BA0FEC01FB97CF17215E1E2651AC",
+    "updaterUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.83.0/UpdaterQUANTIX.exe",
+    "updaterSha256":  "50E0A43295B79CAF02757FA45FDB8D2AA653FD7C7C622483B0F5E04650FE3B80",
+    "notes":  "Cobranza y especiales: valida por nombre los contratos Core requeridos, admite las rutinas adicionales de cierres historicos y mantiene el bloqueo antes de terminal si falta una rutina obligatoria. Especial conserva la captura y muestra aviso controlado. No requiere rutinas SQL nuevas para esta correccion.",
     "mandatory":  false
 }
