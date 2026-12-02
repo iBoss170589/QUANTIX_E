@@ -1,9 +1,9 @@
 {
-    "version":  "1.0.83.0",
-    "downloadUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.83.0/QUANTIX_E_1.0.83.0.zip",
-    "sha256":  "C4C3EE29319983CFF7F7BE7EDA7074D15425BA0FEC01FB97CF17215E1E2651AC",
-    "updaterUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.83.0/UpdaterQUANTIX.exe",
-    "updaterSha256":  "50E0A43295B79CAF02757FA45FDB8D2AA653FD7C7C622483B0F5E04650FE3B80",
-    "notes":  "Cobranza y especiales: valida por nombre los contratos Core requeridos, admite las rutinas adicionales de cierres historicos y mantiene el bloqueo antes de terminal si falta una rutina obligatoria. Especial conserva la captura y muestra aviso controlado. No requiere rutinas SQL nuevas para esta correccion.",
+    "version":  "1.0.84.0",
+    "downloadUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.84.0/QUANTIX_E_1.0.84.0.zip",
+    "sha256":  "5E1EE596F42E0D3AE1E6C46F96EBD5095CBF882A2792293E5FAAFB4CC161A742",
+    "updaterUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.84.0/UpdaterQUANTIX.exe",
+    "updaterSha256":  "43EB785BE400B407FC8F9BE83B65ECED26900E269CFBF596A1752779F2B2C44F",
+    "notes":  "Ventas en espera Joyeria A/B: guarda el detalle como XML compatible con Core, recupera cliente y partidas y conserva la espera si falla la carga. Valida existencias antes de retirarla de la lista. Impide suspender ventas con un pago o confirmacion por resolver. No requiere rutinas SQL nuevas.",
     "mandatory":  false
 }
