@@ -1,9 +1,9 @@
 {
-    "version":  "1.0.84.0",
-    "downloadUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.84.0/QUANTIX_E_1.0.84.0.zip",
-    "sha256":  "5E1EE596F42E0D3AE1E6C46F96EBD5095CBF882A2792293E5FAAFB4CC161A742",
-    "updaterUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.84.0/UpdaterQUANTIX.exe",
-    "updaterSha256":  "43EB785BE400B407FC8F9BE83B65ECED26900E269CFBF596A1752779F2B2C44F",
-    "notes":  "Ventas en espera Joyeria A/B: guarda el detalle como XML compatible con Core, recupera cliente y partidas y conserva la espera si falla la carga. Valida existencias antes de retirarla de la lista. Impide suspender ventas con un pago o confirmacion por resolver. No requiere rutinas SQL nuevas.",
+    "version":  "1.0.87.0",
+    "downloadUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.87.0/QUANTIX_E_1.0.87.0.zip",
+    "sha256":  "93AF213B7C085E5CD1963306149D086A0CFC4BD470928C69870BD68971A551BE",
+    "updaterUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.87.0/UpdaterQUANTIX.exe",
+    "updaterSha256":  "0145DE0CEE5434D40DD9FDAC451E97C860B16766C4C43B65BBEC3F37CF01937D",
+    "notes":  "Traspasos CEDIS: recalcula el remanente al editar cantidades y permite eliminar partidas antes de confirmar. Conserva el origen en almacen 1 y recibe en el almacen configurado de la sucursal. Candado de instancia unica por instalacion. El actualizador bloquea nuevas aperturas, espera todas las ventanas de la misma instalacion y comprueba que el ejecutable este libre antes de reemplazar archivos. Respeta operaciones pendientes y no termina procesos a la fuerza. No requiere rutinas BD nuevas.",
     "mandatory":  false
 }
