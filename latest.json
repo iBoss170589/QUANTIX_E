@@ -1,9 +1,9 @@
 {
-    "version":  "1.0.87.0",
-    "downloadUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.87.0/QUANTIX_E_1.0.87.0.zip",
-    "sha256":  "93AF213B7C085E5CD1963306149D086A0CFC4BD470928C69870BD68971A551BE",
-    "updaterUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.87.0/UpdaterQUANTIX.exe",
-    "updaterSha256":  "0145DE0CEE5434D40DD9FDAC451E97C860B16766C4C43B65BBEC3F37CF01937D",
-    "notes":  "Traspasos CEDIS: recalcula el remanente al editar cantidades y permite eliminar partidas antes de confirmar. Conserva el origen en almacen 1 y recibe en el almacen configurado de la sucursal. Candado de instancia unica por instalacion. El actualizador bloquea nuevas aperturas, espera todas las ventanas de la misma instalacion y comprueba que el ejecutable este libre antes de reemplazar archivos. Respeta operaciones pendientes y no termina procesos a la fuerza. No requiere rutinas BD nuevas.",
+    "version":  "1.0.93.0",
+    "downloadUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.93.0/QUANTIX_E_1.0.93.0.zip",
+    "sha256":  "43171AB02D882F638585A1101662657BD12626FC8DE5A0E7CDB6C3D532311437",
+    "updaterUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.93.0/UpdaterQUANTIX.exe",
+    "updaterSha256":  "E356360647897A89129E2B45B90FEE25819A243016DEBA3708D61CC78523978C",
+    "notes":  "POS normal: modulo independiente de etiquetas con medidas personalizadas, rollo y hojas A4, columnas y separaciones, Code 128 y QR, copias por producto, vista previa, prueba y configuracion local por equipo. Impresion mediante controladores Windows. Joyeria conserva su modulo. No requiere rutinas BD.",
     "mandatory":  false
 }
