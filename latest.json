@@ -1,9 +1,9 @@
 {
-    "version":  "1.0.96.0",
-    "downloadUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.96.0/QUANTIX_E_1.0.96.0.zip",
-    "sha256":  "143922BC5B3A5D6FDE3DB0DBE821E435861D97B6BFB9CE08E7E8C2E4878FCB43",
-    "updaterUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.96.0/UpdaterQUANTIX.exe",
-    "updaterSha256":  "896303163A9CA3AAD0B79691452DF72AB684810ECE38BF1735502A8CAB4D8069",
-    "notes":  "Cierre por grupo de varios dias con arqueo y reimpresion. Actualice Configuracion \u003e Rutinas BD en la sucursal. Joyeria A y B: venta pendiente desde cobranza sin abono; recuperacion de devoluciones y ajustes en espera; totales completos con filtros; solo articulos activos; almacén de sucursal en pases y garantias. Para garantias de ruta aplique Configuracion \u003e Rutinas BD.",
+    "version":  "1.0.97.0",
+    "downloadUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.97.0/QUANTIX_E_1.0.97.0.zip",
+    "sha256":  "84179529836CE654AFCC2B7A16502248119E765B734858BED08C0F00618C9EC1",
+    "updaterUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.97.0/UpdaterQUANTIX.exe",
+    "updaterSha256":  "A2696804FD2E2594972AEB45BF7490C2AF09FC2EE3A22F57A64E9B54B0C4BF83",
+    "notes":  "Reporte de corte: validacion del rango de fechas y totales consistentes cuando se registra otro ingreso. Cobranza: detalle del surtido pendiente de conciliacion.",
     "mandatory":  false
 }
