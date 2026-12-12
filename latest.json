@@ -1,9 +1,9 @@
 {
-    "version":  "1.0.97.0",
-    "downloadUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.97.0/QUANTIX_E_1.0.97.0.zip",
-    "sha256":  "84179529836CE654AFCC2B7A16502248119E765B734858BED08C0F00618C9EC1",
-    "updaterUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.97.0/UpdaterQUANTIX.exe",
-    "updaterSha256":  "A2696804FD2E2594972AEB45BF7490C2AF09FC2EE3A22F57A64E9B54B0C4BF83",
-    "notes":  "Reporte de corte: validacion del rango de fechas y totales consistentes cuando se registra otro ingreso. Cobranza: detalle del surtido pendiente de conciliacion.",
+    "version":  "1.0.99.0",
+    "downloadUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.99.0/QUANTIX_E_1.0.99.0.zip",
+    "sha256":  "8D23D0E0F0D24A1D173C16F9E49A4FF76AE3F2CE83F04E481D4E07DBC40A234D",
+    "updaterUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.99.0/UpdaterQUANTIX.exe",
+    "updaterSha256":  "4E127C7BB2A3A422E6C45B16AF161DCB7184BF46204A6AE04033DDFE46AF49E6",
+    "notes":  "Cobranza: conciliacion de surtidos importados desde la pantalla, con confirmacion de folios y del corte del mismo grupo. Conserva el historial de documentos y saldos.",
     "mandatory":  false
 }
