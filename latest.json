@@ -1,9 +1,9 @@
 {
-    "version":  "1.0.93.0",
-    "downloadUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.93.0/QUANTIX_E_1.0.93.0.zip",
-    "sha256":  "43171AB02D882F638585A1101662657BD12626FC8DE5A0E7CDB6C3D532311437",
-    "updaterUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.93.0/UpdaterQUANTIX.exe",
-    "updaterSha256":  "E356360647897A89129E2B45B90FEE25819A243016DEBA3708D61CC78523978C",
-    "notes":  "POS normal: modulo independiente de etiquetas con medidas personalizadas, rollo y hojas A4, columnas y separaciones, Code 128 y QR, copias por producto, vista previa, prueba y configuracion local por equipo. Impresion mediante controladores Windows. Joyeria conserva su modulo. No requiere rutinas BD.",
+    "version":  "1.0.96.0",
+    "downloadUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.96.0/QUANTIX_E_1.0.96.0.zip",
+    "sha256":  "143922BC5B3A5D6FDE3DB0DBE821E435861D97B6BFB9CE08E7E8C2E4878FCB43",
+    "updaterUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.96.0/UpdaterQUANTIX.exe",
+    "updaterSha256":  "896303163A9CA3AAD0B79691452DF72AB684810ECE38BF1735502A8CAB4D8069",
+    "notes":  "Cierre por grupo de varios dias con arqueo y reimpresion. Actualice Configuracion \u003e Rutinas BD en la sucursal. Joyeria A y B: venta pendiente desde cobranza sin abono; recuperacion de devoluciones y ajustes en espera; totales completos con filtros; solo articulos activos; almacén de sucursal en pases y garantias. Para garantias de ruta aplique Configuracion \u003e Rutinas BD.",
     "mandatory":  false
 }
