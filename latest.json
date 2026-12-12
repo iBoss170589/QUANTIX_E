@@ -1,9 +1,9 @@
 {
-    "version":  "1.0.99.0",
-    "downloadUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.99.0/QUANTIX_E_1.0.99.0.zip",
-    "sha256":  "8D23D0E0F0D24A1D173C16F9E49A4FF76AE3F2CE83F04E481D4E07DBC40A234D",
-    "updaterUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.99.0/UpdaterQUANTIX.exe",
-    "updaterSha256":  "4E127C7BB2A3A422E6C45B16AF161DCB7184BF46204A6AE04033DDFE46AF49E6",
-    "notes":  "Cobranza: conciliacion de surtidos importados desde la pantalla, con confirmacion de folios y del corte del mismo grupo. Conserva el historial de documentos y saldos.",
+    "version":  "1.0.100.0",
+    "downloadUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.100.0/QUANTIX_E_1.0.100.0.zip",
+    "sha256":  "4A997B60220F1FD18DB15C25F654DD1814FA4361DD5EAED376B6975DACE0E68A",
+    "updaterUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.100.0/UpdaterQUANTIX.exe",
+    "updaterSha256":  "5C7D7865ED79E14ABBF1898B777B237C9EF79D4451C88E9D36DC7AFABFDB8B82",
+    "notes":  "El reporte reconoce los cortes confirmados de varios dias y habilita su reimpresion al consultar el periodo o un dia incluido.",
     "mandatory":  false
 }
