@@ -1,9 +1,9 @@
 {
-    "version":  "1.0.102.0",
-    "downloadUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.102.0/QUANTIX_E_1.0.102.0.zip",
-    "sha256":  "C32CB4375E678A02C1FEAE0952A07EEBBD209FCD9A4F6486DA8C10459D9AF617",
-    "updaterUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.102.0/UpdaterQUANTIX.exe",
-    "updaterSha256":  "3B2769242D493BBEB9147AF495038143B634D5CAA260FE576789E1103F17C003",
-    "notes":  "El inicio de sucursal excluye los dias que ya pertenecen a un cierre confirmado. Reporte de corte muestra el motivo cuando Cerrar grupo esta deshabilitado.",
+    "version":  "1.0.104.0",
+    "downloadUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.104.0/QUANTIX_E_1.0.104.0.zip",
+    "sha256":  "653AABCAD5DDA8897A1BDC2E9F8BA9A3CDA8EC2D35A41EC20795FC106EA57E57",
+    "updaterUrl":  "https://github.com/iBoss170589/QUANTIX_E/releases/download/v1.0.104.0/UpdaterQUANTIX.exe",
+    "updaterSha256":  "8F525D3690064E0FE9194F0002CDD98F07C040D99322C92D93DFF7A3A6E02BA7",
+    "notes":  "Permite cerrar la caja pendiente de un dia cuando sus cobros identifican un surtido ya cerrado, y conserva los cierres y folios originales. Aplique Configuracion \u003e Rutinas BD en la sucursal.",
     "mandatory":  false
 }
